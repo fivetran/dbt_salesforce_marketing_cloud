@@ -1,3 +1,14 @@
+# dbt_salesforce_marketing_cloud v0.8.0
+
+[PR #27](https://github.com/fivetran/dbt_salesforce_marketing_cloud/pull/27) includes the following updates:
+
+## Schema/Data Change
+**1 total change • 0 possible breaking changes**
+
+| Data Model(s) | Change type | Old | New | Notes |
+| ------------- | ----------- | --- | --- | ----- |
+| [stg_salesforce_marketing_cloud__subscriber](https://fivetran.github.io/dbt_salesforce_marketing_cloud/#!/model/model.salesforce_marketing_cloud.stg_salesforce_marketing_cloud__subscriber)<br>[salesforce_marketing_cloud__subscriber_overview](https://fivetran.github.io/dbt_salesforce_marketing_cloud/#!/model/model.salesforce_marketing_cloud.salesforce_marketing_cloud__subscriber_overview)<br>[salesforce_marketing_cloud__subscriber_lists](https://fivetran.github.io/dbt_salesforce_marketing_cloud/#!/model/model.salesforce_marketing_cloud.salesforce_marketing_cloud__subscriber_lists) | Deprecated field | email_type_preference |  | Retained in this release and sunset on January 29, 2027 - see [Issue #26](https://github.com/fivetran/dbt_salesforce_marketing_cloud/issues/26). No longer populated for tracking extract connections. |
+
 # dbt_salesforce_marketing_cloud v0.7.0
 
 [PR #23](https://github.com/fivetran/dbt_salesforce_marketing_cloud/pull/23) includes the following updates:
