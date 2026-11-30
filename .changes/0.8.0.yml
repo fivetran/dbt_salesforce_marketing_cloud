@@ -2,10 +2,12 @@ version: 0.8.0
 pr_number: 27
 schema_data_changes:
   entries:
-    - models:
-        - '[stg_salesforce_marketing_cloud__subscriber](https://fivetran.github.io/dbt_salesforce_marketing_cloud/#!/model/model.salesforce_marketing_cloud.stg_salesforce_marketing_cloud__subscriber)'
-        - '[salesforce_marketing_cloud__subscriber_overview](https://fivetran.github.io/dbt_salesforce_marketing_cloud/#!/model/model.salesforce_marketing_cloud.salesforce_marketing_cloud__subscriber_overview)'
-        - '[salesforce_marketing_cloud__subscriber_lists](https://fivetran.github.io/dbt_salesforce_marketing_cloud/#!/model/model.salesforce_marketing_cloud.salesforce_marketing_cloud__subscriber_lists)'
-      change_type: Deprecated field
-      old: email_type_preference
-      notes: "Retained in this release and sunset on January 29, 2027 - see [Issue #26](https://github.com/fivetran/dbt_salesforce_marketing_cloud/issues/26). No longer populated for tracking extract connections."
+  - models:
+    - '[stg_salesforce_marketing_cloud__subscriber](https://fivetran.github.io/dbt_salesforce_marketing_cloud/#!/model/model.salesforce_marketing_cloud.stg_salesforce_marketing_cloud__subscriber)'
+    - '[salesforce_marketing_cloud__subscriber_overview](https://fivetran.github.io/dbt_salesforce_marketing_cloud/#!/model/model.salesforce_marketing_cloud.salesforce_marketing_cloud__subscriber_overview)'
+    - '[salesforce_marketing_cloud__subscriber_lists](https://fivetran.github.io/dbt_salesforce_marketing_cloud/#!/model/model.salesforce_marketing_cloud.salesforce_marketing_cloud__subscriber_lists)'
+    change_type: Deprecated field
+    old: email_type_preference
+    notes: 'Retained in this release and sunset on January 29, 2027 - see [Issue #26](https://github.com/fivetran/dbt_salesforce_marketing_cloud/issues/26).
+      No longer populated for tracking extract connections.'
+date: '2026-11-30'
