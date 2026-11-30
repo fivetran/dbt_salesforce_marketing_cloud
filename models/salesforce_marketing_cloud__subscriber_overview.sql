@@ -14,7 +14,7 @@ with subscribers as (
       subscribers.subscriber_key,
       subscribers.created_date,
       subscribers.email_address,
-      subscribers.email_type_preference,
+      subscribers.email_type_preference, -- DEPRECATED: sunset on 2027-01-29. See https://github.com/fivetran/dbt_salesforce_marketing_cloud/issues/26
       subscribers.subscriber_status,
       subscribers.is_active,
       subscribers.unsubscribed_date,

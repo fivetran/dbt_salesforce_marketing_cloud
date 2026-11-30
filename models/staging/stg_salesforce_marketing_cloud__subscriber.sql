@@ -24,11 +24,11 @@ final as (
         source_relation,
         cast(created_date as {{ dbt.type_timestamp() }}) as created_date,
         email_address,
-        email_type_preference,
         cast(id as {{ dbt.type_string() }}) as subscriber_id,
         status as subscriber_status,
         subscriber_key,
-        cast(unsubscribed_date as {{ dbt.type_timestamp() }}) as unsubscribed_date
+        cast(unsubscribed_date as {{ dbt.type_timestamp() }}) as unsubscribed_date,
+        email_type_preference -- DEPRECATED: sunset on 2027-01-29. See https://github.com/fivetran/dbt_salesforce_marketing_cloud/issues/26
     from fields
     where not coalesce(_fivetran_deleted, false)
 )
