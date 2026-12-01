@@ -1,4 +1,4 @@
-# dbt_salesforce_marketing_cloud v0.8.0
+# dbt_salesforce_marketing_cloud v0.7.1
 
 [PR #27](https://github.com/fivetran/dbt_salesforce_marketing_cloud/pull/27) includes the following updates:
 
