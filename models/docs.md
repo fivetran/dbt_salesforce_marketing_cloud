@@ -48,7 +48,7 @@
 
 {% docs email_name %} Specifies the name of an email message associated with a send. {% enddocs %}
 
-{% docs email_type_preference %} (DEPRECATED as of November 2026, sunset on January 29, 2027) The format to use when sending an email to a subscriber. Valid values include (HTML, Text). This field is no longer populated for tracking extract connections, as Salesforce Marketing Cloud moved the `SUBSCRIBER` table to tracking extract. It is removed from this package on January 29, 2027. See the [deprecation tracker](https://github.com/fivetran/dbt_salesforce_marketing_cloud/issues/26) for details. {% enddocs %}
+{% docs email_type_preference %} [DEPRECATED] The format to use when sending an email to a subscriber. Valid values include (HTML, Text). This field is no longer populated for tracking extract connections, as Salesforce Marketing Cloud moved the `SUBSCRIBER` table to tracking extract. It is removed from this package on January 29, 2027. See the [deprecation tracker](https://github.com/fivetran/dbt_salesforce_marketing_cloud/issues/26) for details. {% enddocs %}
 
 {% docs event %} Each record represents an event. {% enddocs %}
 
