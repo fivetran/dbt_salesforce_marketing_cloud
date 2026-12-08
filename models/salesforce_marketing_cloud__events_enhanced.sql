@@ -1,7 +1,7 @@
 {{ config(
     materialized='incremental' if is_incremental_compatible(target) else 'table',
     unique_key='event_id',
-    incremental_strategy='insert_overwrite' if target.type in ('bigquery','spark','databricks', 'lakecompute') else 'delete+insert',
+    incremental_strategy='insert_overwrite' if target.type in ('bigquery','spark','databricks') else 'delete+insert',
     partition_by={'field': 'event_date', 'data_type': 'date'} if target.type not in ('spark', 'databricks', 'duckdb') else ['event_date'],
     cluster_by = ['event_date'],
     file_format='delta'
